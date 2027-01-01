@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gazap Üzümleri | Kütüphane Atölyesi</title>
+    <link rel="stylesheet" href="../tasarim.css">
+    <script src="../kitap-dil.js" defer></script>
+    <script src="../kitap-sayfasi.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+</head>
+<body data-kitap="078" data-stok="4" data-mevcut="4" data-tur="Roman">
+    <header class="eser-ust">
+        <div class="kapsayici">
+            <a class="marka" data-ana-baglanti href="../index.html#ana-sayfa"><span class="marka-simge"><img src="../assets/logo.svg" alt="" width="44" height="44"></span><span class="marka-yazi"><strong>Kütüphane</strong><small>ATÖLYESİ</small></span></a>
+            <div class="menu-eylemleri">
+                <select id="eser-dil" class="dil-secimi" aria-label="Dil"><option value="tr">Türkçe</option><option value="en">English</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="ar">العربية</option></select>
+                <button type="button" class="ikon-dugme" id="eser-tema" aria-label="Karanlık temaya geç">☾</button>
+                <a class="dugme dugme-ikincil" id="eser-hesap" href="../index.html?kitap=078#katalog" data-ceviri="Giriş yap">Giriş yap</a>
+            </div>
+        </div>
+    </header>
+    <main class="kapsayici eser-ana">
+        <a data-ana-baglanti class="eser-geri" href="../index.html#katalog">← <span data-ceviri="Kataloğa dön">Kataloğa dön</span></a>
+        <section class="eser-hero">
+            <div>
+                <div class="eser-kapak"><span>Gazap Üzümleri<br><small>John Steinbeck</small></span><img id="eser-kapak" alt="Gazap Üzümleri" hidden></div>
+                <p class="eser-kapak-alt"><a id="eser-kapak-kaynak" class="kaynak-baglanti" target="_blank" rel="noopener noreferrer"></a></p>
+            </div>
+            <div>
+                <span class="tur-etiketi" data-ceviri="Roman">Roman</span>
+                <h1 id="eser-ad" class="eser-baslik">Gazap Üzümleri</h1>
+                <p id="eser-yazar" class="eser-yazar">John Steinbeck</p>
+                <p id="eser-site-puan" class="kitap-puan"></p>
+                <h2 data-ceviri="Kitap hakkında">Kitap hakkında</h2>
+                <p id="eser-ozet">Ekonomik zorluklar sırasında göç eden bir ailenin yaşamı, eşitsizlik ve dayanışma çerçevesinde incelenir.</p>
+                <div class="veri-eylem">
+                    <button id="eser-odunc" type="button" class="dugme dugme-ana" disabled data-ceviri="Ödünç al">Ödünç al</button>
+                    <button id="eser-favori" type="button" class="dugme dugme-ikincil" disabled>♡</button>
+                </div>
+                <p id="eser-mesaj" class="form-mesaj" role="status"></p>
+            </div>
+        </section>
+        <div class="eser-icerik">
+            <div>
+                <section class="eser-panel">
+                    <h2 data-ceviri="Site yorumları">Site yorumları</h2>
+                    <p id="eser-yorum-giris" data-ceviri="Yorum yazmak, ödünç almak ve okumalarını kaydetmek için giriş yap.">Yorum yazmak, ödünç almak ve okumalarını kaydetmek için giriş yap.</p>
+                    <form id="eser-yorum-form" hidden>
+                        <fieldset class="yildiz-secimi"><legend data-ceviri="Puanın">Puanın</legend>
+                            <label><input type="radio" name="puan" value="1" required> ★1</label>
+                            <label><input type="radio" name="puan" value="2"> ★2</label>
+                            <label><input type="radio" name="puan" value="3"> ★3</label>
+                            <label><input type="radio" name="puan" value="4"> ★4</label>
+                            <label><input type="radio" name="puan" value="5"> ★5</label>
+                        </fieldset>
+                        <label for="eser-yorum" data-ceviri="Yorumun">Yorumun</label>
+                        <textarea id="eser-yorum" rows="4" minlength="3" maxlength="500" required></textarea>
+                        <div class="veri-eylem"><button type="submit" class="dugme dugme-ana" data-ceviri="Kaydet">Kaydet</button><button id="eser-yorum-sil" type="button" class="dugme dugme-ikincil" data-ceviri="Sil" hidden>Sil</button></div>
+                    </form>
+                    <div id="eser-yorum-listesi"></div>
+                </section>
+                <section class="eser-panel" id="okur-yorumlari"><h2>Kitap değerlendirmeleri</h2><h3>Editör değerlendirmesi (yapay zekâ)</h3><p>Göç ve ekonomik eşitsizlik, aile dayanışması üzerinden güçlü biçimde aktarılıyor.</p><h3>Okur yorumları</h3><p>Doğrulanmış okur yorumu henüz eklenmedi.</p><p><a target="_blank" rel="noopener noreferrer" href="https://www.google.com/search?q=site%3A1000kitap.com%2Fkitap+Gazap+%C3%9Cz%C3%BCmleri+John+Steinbeck+incelemeler">Google üzerinden 1000Kitap yorumlarını bul</a></p></section>
+                <section class="eser-panel dis-kaynak">
+                    <h2 data-ceviri="Google Books değerlendirmesi">Google Books değerlendirmesi</h2>
+                    <p>Google Books yorum metinlerini API üzerinden sunmaz; yorumlar için kaynak bağlantısını aç.</p><p id="eser-google-puan" class="istatistik-deger"></p>
+                    <a id="eser-google-link" class="kaynak-baglanti" target="_blank" rel="noopener noreferrer" data-ceviri="Google Books'ta incele">Google Books'ta incele</a>
+                    <p class="kaynak-not" data-ceviri="Google Books yorum metinlerini sunmaz. Sitemizin yorumları aşağıdadır.">Google Books yorum metinlerini sunmaz. Sitemizin yorumları aşağıdadır.</p>
+                </section>
+            </div>
+            <aside>
+                <section class="eser-panel">
+                    <h2 data-ceviri="Kişisel kitaplığım">Kişisel kitaplığım</h2>
+                    <label for="eser-durum" data-ceviri="Okuma durumum">Okuma durumum</label>
+                    <select id="eser-durum" disabled>
+                        <option value="okunmadi" data-ceviri="Henüz okumadım">Henüz okumadım</option>
+                        <option value="liste" data-ceviri="Okumak istiyorum">Okumak istiyorum</option>
+                        <option value="okuyor" data-ceviri="Okuyorum">Okuyorum</option>
+                        <option value="okundu" data-ceviri="Okudum">Okudum</option>
+                    </select>
+                    <p id="eser-durum-mesaj" class="form-mesaj" role="status"></p>
+                    <a data-ana-baglanti href="../index.html#okuma-gecmisi" class="kaynak-baglanti" data-ceviri="Okuma geçmişim ve istatistiklerim">Okuma geçmişim ve istatistiklerim</a>
+                </section>
+                <section class="eser-panel">
+                    <h2 data-ceviri="Kütüphane bilgileri">Kütüphane bilgileri</h2>
+                    <div class="eser-meta"><div><small data-ceviri="Raf kodu">Raf kodu</small><strong>R-08 / 078</strong></div><div><small data-ceviri="Müsait nüsha">Müsait nüsha</small><strong id="eser-stok">4/4</strong></div><div><small data-ceviri="Ödünç süresi">Ödünç süresi</small><strong data-ceviri="14 gün">14 gün</strong></div><div><small data-ceviri="Dil">Dil</small><strong data-ceviri="Türkçe baskı">Türkçe baskı</strong></div></div>
+                </section>
+                <section class="eser-panel">
+                    <h2 data-ceviri="Dış kaynak baskı bilgileri">Dış kaynak baskı bilgileri</h2>
+                    <p id="eser-kaynak-durum"></p>
+                    <div class="eser-meta"><div><small>ISBN</small><strong id="eser-isbn">—</strong></div><div><small data-ceviri="Sayfa sayısı">Sayfa sayısı</small><strong id="eser-sayfa">—</strong></div><div><small data-ceviri="Yayınevi">Yayınevi</small><strong id="eser-yayin">—</strong></div><div><small data-ceviri="Yayın tarihi">Yayın tarihi</small><strong id="eser-tarih">—</strong></div></div>
+                </section>
+            </aside>
+        </div>
+        <nav class="eser-sayfa-nav"><a class="dugme dugme-ikincil" data-kitap-baglanti href="kitap-077.html"><span data-ceviri="Önceki kitap">Önceki kitap</span></a><a class="dugme dugme-ikincil" data-kitap-baglanti href="kitap-079.html"><span data-ceviri="Sonraki kitap">Sonraki kitap</span></a></nav>
+    </main>
+</body>
+</html>
