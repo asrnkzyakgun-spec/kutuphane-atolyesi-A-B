@@ -1,0 +1,1476 @@
+{
+  "kitaplar": [
+    {
+      "kitap": "001",
+      "tur": "Roman",
+      "raf": "R-01 / 001",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Kürk Mantolu Madonna",
+      "yazar": "Sabahattin Ali"
+    },
+    {
+      "kitap": "002",
+      "tur": "Roman",
+      "raf": "R-01 / 002",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Kuyucaklı Yusuf",
+      "yazar": "Sabahattin Ali"
+    },
+    {
+      "kitap": "003",
+      "tur": "Roman",
+      "raf": "R-01 / 003",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "İçimizdeki Şeytan",
+      "yazar": "Sabahattin Ali"
+    },
+    {
+      "kitap": "004",
+      "tur": "Roman",
+      "raf": "R-01 / 004",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Saatleri Ayarlama Enstitüsü",
+      "yazar": "Ahmet Hamdi Tanpınar"
+    },
+    {
+      "kitap": "005",
+      "tur": "Roman",
+      "raf": "R-01 / 005",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Huzur",
+      "yazar": "Ahmet Hamdi Tanpınar"
+    },
+    {
+      "kitap": "006",
+      "tur": "Roman",
+      "raf": "R-01 / 006",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Tutunamayanlar",
+      "yazar": "Oğuz Atay"
+    },
+    {
+      "kitap": "007",
+      "tur": "Roman",
+      "raf": "R-01 / 007",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Tehlikeli Oyunlar",
+      "yazar": "Oğuz Atay"
+    },
+    {
+      "kitap": "008",
+      "tur": "Roman",
+      "raf": "R-01 / 008",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "İnce Memed",
+      "yazar": "Yaşar Kemal"
+    },
+    {
+      "kitap": "009",
+      "tur": "Roman",
+      "raf": "R-01 / 009",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Ağrıdağı Efsanesi",
+      "yazar": "Yaşar Kemal"
+    },
+    {
+      "kitap": "010",
+      "tur": "Roman",
+      "raf": "R-01 / 010",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Çalıkuşu",
+      "yazar": "Reşat Nuri Güntekin"
+    },
+    {
+      "kitap": "011",
+      "tur": "Roman",
+      "raf": "R-02 / 011",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Yaprak Dökümü",
+      "yazar": "Reşat Nuri Güntekin"
+    },
+    {
+      "kitap": "012",
+      "tur": "Roman",
+      "raf": "R-02 / 012",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Eylül",
+      "yazar": "Mehmet Rauf"
+    },
+    {
+      "kitap": "013",
+      "tur": "Roman",
+      "raf": "R-02 / 013",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Aşk-ı Memnu",
+      "yazar": "Halit Ziya Uşaklıgil"
+    },
+    {
+      "kitap": "014",
+      "tur": "Roman",
+      "raf": "R-02 / 014",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Mai ve Siyah",
+      "yazar": "Halit Ziya Uşaklıgil"
+    },
+    {
+      "kitap": "015",
+      "tur": "Roman",
+      "raf": "R-02 / 015",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Sinekli Bakkal",
+      "yazar": "Halide Edib Adıvar"
+    },
+    {
+      "kitap": "016",
+      "tur": "Roman",
+      "raf": "R-02 / 016",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Yaban",
+      "yazar": "Yakup Kadri Karaosmanoğlu"
+    },
+    {
+      "kitap": "017",
+      "tur": "Roman",
+      "raf": "R-02 / 017",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Kiralık Konak",
+      "yazar": "Yakup Kadri Karaosmanoğlu"
+    },
+    {
+      "kitap": "018",
+      "tur": "Öykü",
+      "raf": "O-02 / 018",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Memleket Hikâyeleri",
+      "yazar": "Refik Halit Karay"
+    },
+    {
+      "kitap": "019",
+      "tur": "Öykü",
+      "raf": "O-02 / 019",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Semaver",
+      "yazar": "Sait Faik Abasıyanık"
+    },
+    {
+      "kitap": "020",
+      "tur": "Öykü",
+      "raf": "O-02 / 020",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Lüzumsuz Adam",
+      "yazar": "Sait Faik Abasıyanık"
+    },
+    {
+      "kitap": "021",
+      "tur": "Öykü",
+      "raf": "O-03 / 021",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Kağnı",
+      "yazar": "Sabahattin Ali"
+    },
+    {
+      "kitap": "022",
+      "tur": "Öykü",
+      "raf": "O-03 / 022",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Dede Korkut Hikâyeleri",
+      "yazar": "Anonim"
+    },
+    {
+      "kitap": "023",
+      "tur": "Roman",
+      "raf": "R-03 / 023",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Küçük Prens",
+      "yazar": "Antoine de Saint-Exupéry"
+    },
+    {
+      "kitap": "024",
+      "tur": "Roman",
+      "raf": "R-03 / 024",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Hayvan Çiftliği",
+      "yazar": "George Orwell"
+    },
+    {
+      "kitap": "025",
+      "tur": "Roman",
+      "raf": "R-03 / 025",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "1984",
+      "yazar": "George Orwell"
+    },
+    {
+      "kitap": "026",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-03 / 026",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Fahrenheit 451",
+      "yazar": "Ray Bradbury"
+    },
+    {
+      "kitap": "027",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-03 / 027",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Cesur Yeni Dünya",
+      "yazar": "Aldous Huxley"
+    },
+    {
+      "kitap": "028",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-03 / 028",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Dune",
+      "yazar": "Frank Herbert"
+    },
+    {
+      "kitap": "029",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-03 / 029",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Ben, Robot",
+      "yazar": "Isaac Asimov"
+    },
+    {
+      "kitap": "030",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-03 / 030",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Vakıf",
+      "yazar": "Isaac Asimov"
+    },
+    {
+      "kitap": "031",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-04 / 031",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Zaman Makinesi",
+      "yazar": "H. G. Wells"
+    },
+    {
+      "kitap": "032",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-04 / 032",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Dünyalar Savaşı",
+      "yazar": "H. G. Wells"
+    },
+    {
+      "kitap": "033",
+      "tur": "Roman",
+      "raf": "R-04 / 033",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Sefiller",
+      "yazar": "Victor Hugo"
+    },
+    {
+      "kitap": "034",
+      "tur": "Roman",
+      "raf": "R-04 / 034",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Suç ve Ceza",
+      "yazar": "Fyodor Dostoyevski"
+    },
+    {
+      "kitap": "035",
+      "tur": "Roman",
+      "raf": "R-04 / 035",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Yeraltından Notlar",
+      "yazar": "Fyodor Dostoyevski"
+    },
+    {
+      "kitap": "036",
+      "tur": "Roman",
+      "raf": "R-04 / 036",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Anna Karenina",
+      "yazar": "Lev Tolstoy"
+    },
+    {
+      "kitap": "037",
+      "tur": "Öykü",
+      "raf": "O-04 / 037",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "İnsan Ne ile Yaşar?",
+      "yazar": "Lev Tolstoy"
+    },
+    {
+      "kitap": "038",
+      "tur": "Roman",
+      "raf": "R-04 / 038",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "İki Şehrin Hikâyesi",
+      "yazar": "Charles Dickens"
+    },
+    {
+      "kitap": "039",
+      "tur": "Roman",
+      "raf": "R-04 / 039",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Gurur ve Önyargı",
+      "yazar": "Jane Austen"
+    },
+    {
+      "kitap": "040",
+      "tur": "Roman",
+      "raf": "R-04 / 040",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Jane Eyre",
+      "yazar": "Charlotte Brontë"
+    },
+    {
+      "kitap": "041",
+      "tur": "Roman",
+      "raf": "R-05 / 041",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Martin Eden",
+      "yazar": "Jack London"
+    },
+    {
+      "kitap": "042",
+      "tur": "Roman",
+      "raf": "R-05 / 042",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Beyaz Diş",
+      "yazar": "Jack London"
+    },
+    {
+      "kitap": "043",
+      "tur": "Roman",
+      "raf": "R-05 / 043",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Simyacı",
+      "yazar": "Paulo Coelho"
+    },
+    {
+      "kitap": "044",
+      "tur": "Felsefe",
+      "raf": "F-05 / 044",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Denemeler",
+      "yazar": "Montaigne"
+    },
+    {
+      "kitap": "045",
+      "tur": "Felsefe",
+      "raf": "F-05 / 045",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Devlet",
+      "yazar": "Platon"
+    },
+    {
+      "kitap": "046",
+      "tur": "Felsefe",
+      "raf": "F-05 / 046",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Kendime Düşünceler",
+      "yazar": "Marcus Aurelius"
+    },
+    {
+      "kitap": "047",
+      "tur": "Felsefe",
+      "raf": "F-05 / 047",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Sophie'nin Dünyası",
+      "yazar": "Jostein Gaarder"
+    },
+    {
+      "kitap": "048",
+      "tur": "Bilim",
+      "raf": "B-05 / 048",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Evrenin Zarafeti",
+      "yazar": "Brian Greene"
+    },
+    {
+      "kitap": "049",
+      "tur": "Bilim",
+      "raf": "B-05 / 049",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Zamanın Kısa Tarihi",
+      "yazar": "Stephen Hawking"
+    },
+    {
+      "kitap": "050",
+      "tur": "Bilim",
+      "raf": "B-05 / 050",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Kozmos",
+      "yazar": "Carl Sagan"
+    },
+    {
+      "kitap": "051",
+      "tur": "Roman",
+      "raf": "R-06 / 051",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Karamazov Kardeşler",
+      "yazar": "Fyodor Dostoyevski"
+    },
+    {
+      "kitap": "052",
+      "tur": "Roman",
+      "raf": "R-06 / 052",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Budala",
+      "yazar": "Fyodor Dostoyevski"
+    },
+    {
+      "kitap": "053",
+      "tur": "Roman",
+      "raf": "R-06 / 053",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Savaş ve Barış",
+      "yazar": "Lev Tolstoy"
+    },
+    {
+      "kitap": "054",
+      "tur": "Roman",
+      "raf": "R-06 / 054",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Babalar ve Oğullar",
+      "yazar": "İvan Turgenyev"
+    },
+    {
+      "kitap": "055",
+      "tur": "Roman",
+      "raf": "R-06 / 055",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Madame Bovary",
+      "yazar": "Gustave Flaubert"
+    },
+    {
+      "kitap": "056",
+      "tur": "Roman",
+      "raf": "R-06 / 056",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Vadideki Zambak",
+      "yazar": "Honoré de Balzac"
+    },
+    {
+      "kitap": "057",
+      "tur": "Roman",
+      "raf": "R-06 / 057",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Monte Kristo Kontu",
+      "yazar": "Alexandre Dumas"
+    },
+    {
+      "kitap": "058",
+      "tur": "Roman",
+      "raf": "R-06 / 058",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Üç Silahşörler",
+      "yazar": "Alexandre Dumas"
+    },
+    {
+      "kitap": "059",
+      "tur": "Roman",
+      "raf": "R-06 / 059",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Robinson Crusoe",
+      "yazar": "Daniel Defoe"
+    },
+    {
+      "kitap": "060",
+      "tur": "Roman",
+      "raf": "R-06 / 060",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Gulliver'in Gezileri",
+      "yazar": "Jonathan Swift"
+    },
+    {
+      "kitap": "061",
+      "tur": "Roman",
+      "raf": "R-07 / 061",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Oliver Twist",
+      "yazar": "Charles Dickens"
+    },
+    {
+      "kitap": "062",
+      "tur": "Roman",
+      "raf": "R-07 / 062",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Büyük Umutlar",
+      "yazar": "Charles Dickens"
+    },
+    {
+      "kitap": "063",
+      "tur": "Roman",
+      "raf": "R-07 / 063",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Uğultulu Tepeler",
+      "yazar": "Emily Brontë"
+    },
+    {
+      "kitap": "064",
+      "tur": "Roman",
+      "raf": "R-07 / 064",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Küçük Kadınlar",
+      "yazar": "Louisa May Alcott"
+    },
+    {
+      "kitap": "065",
+      "tur": "Roman",
+      "raf": "R-07 / 065",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Drakula",
+      "yazar": "Bram Stoker"
+    },
+    {
+      "kitap": "066",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-07 / 066",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Frankenstein",
+      "yazar": "Mary Shelley"
+    },
+    {
+      "kitap": "067",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-07 / 067",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Denizler Altında Yirmi Bin Fersah",
+      "yazar": "Jules Verne"
+    },
+    {
+      "kitap": "068",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-07 / 068",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Dünyanın Merkezine Yolculuk",
+      "yazar": "Jules Verne"
+    },
+    {
+      "kitap": "069",
+      "tur": "Roman",
+      "raf": "R-07 / 069",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Seksen Günde Devriâlem",
+      "yazar": "Jules Verne"
+    },
+    {
+      "kitap": "070",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-07 / 070",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Ay'a Yolculuk",
+      "yazar": "Jules Verne"
+    },
+    {
+      "kitap": "071",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-08 / 071",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Solaris",
+      "yazar": "Stanisław Lem"
+    },
+    {
+      "kitap": "072",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-08 / 072",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Otostopçunun Galaksi Rehberi",
+      "yazar": "Douglas Adams"
+    },
+    {
+      "kitap": "073",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-08 / 073",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Marslı",
+      "yazar": "Andy Weir"
+    },
+    {
+      "kitap": "074",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-08 / 074",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Mülksüzler",
+      "yazar": "Ursula K. Le Guin"
+    },
+    {
+      "kitap": "075",
+      "tur": "Bilim Kurgu",
+      "raf": "BK-08 / 075",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Karanlığın Sol Eli",
+      "yazar": "Ursula K. Le Guin"
+    },
+    {
+      "kitap": "076",
+      "tur": "Roman",
+      "raf": "R-08 / 076",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Martı Jonathan Livingston",
+      "yazar": "Richard Bach"
+    },
+    {
+      "kitap": "077",
+      "tur": "Roman",
+      "raf": "R-08 / 077",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Yaşlı Adam ve Deniz",
+      "yazar": "Ernest Hemingway"
+    },
+    {
+      "kitap": "078",
+      "tur": "Roman",
+      "raf": "R-08 / 078",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Gazap Üzümleri",
+      "yazar": "John Steinbeck"
+    },
+    {
+      "kitap": "079",
+      "tur": "Roman",
+      "raf": "R-08 / 079",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Fareler ve İnsanlar",
+      "yazar": "John Steinbeck"
+    },
+    {
+      "kitap": "080",
+      "tur": "Öykü",
+      "raf": "O-08 / 080",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Dönüşüm",
+      "yazar": "Franz Kafka"
+    },
+    {
+      "kitap": "081",
+      "tur": "Roman",
+      "raf": "R-09 / 081",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Dava",
+      "yazar": "Franz Kafka"
+    },
+    {
+      "kitap": "082",
+      "tur": "Roman",
+      "raf": "R-09 / 082",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Şato",
+      "yazar": "Franz Kafka"
+    },
+    {
+      "kitap": "083",
+      "tur": "Öykü",
+      "raf": "O-09 / 083",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Bilinmeyen Bir Kadının Mektubu",
+      "yazar": "Stefan Zweig"
+    },
+    {
+      "kitap": "084",
+      "tur": "Öykü",
+      "raf": "O-09 / 084",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Satranç",
+      "yazar": "Stefan Zweig"
+    },
+    {
+      "kitap": "085",
+      "tur": "Öykü",
+      "raf": "O-09 / 085",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Yakıcı Sır",
+      "yazar": "Stefan Zweig"
+    },
+    {
+      "kitap": "086",
+      "tur": "Roman",
+      "raf": "R-09 / 086",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Bir İdam Mahkûmunun Son Günü",
+      "yazar": "Victor Hugo"
+    },
+    {
+      "kitap": "087",
+      "tur": "Roman",
+      "raf": "R-09 / 087",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Bülbülü Öldürmek",
+      "yazar": "Harper Lee"
+    },
+    {
+      "kitap": "088",
+      "tur": "Felsefe",
+      "raf": "F-09 / 088",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Hayatın Anlamı",
+      "yazar": "Terry Eagleton"
+    },
+    {
+      "kitap": "089",
+      "tur": "Roman",
+      "raf": "R-09 / 089",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Franny ve Zooey",
+      "yazar": "J. D. Salinger"
+    },
+    {
+      "kitap": "090",
+      "tur": "Roman",
+      "raf": "R-09 / 090",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Çavdar Tarlasında Çocuklar",
+      "yazar": "J. D. Salinger"
+    },
+    {
+      "kitap": "091",
+      "tur": "Roman",
+      "raf": "R-10 / 091",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Şeker Portakalı",
+      "yazar": "José Mauro de Vasconcelos"
+    },
+    {
+      "kitap": "092",
+      "tur": "Felsefe",
+      "raf": "F-10 / 092",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Dostluk Üzerine",
+      "yazar": "Cicero"
+    },
+    {
+      "kitap": "093",
+      "tur": "Felsefe",
+      "raf": "F-10 / 093",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Nikomakhos'a Etik",
+      "yazar": "Aristoteles"
+    },
+    {
+      "kitap": "094",
+      "tur": "Felsefe",
+      "raf": "F-10 / 094",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Sokrates'in Savunması",
+      "yazar": "Platon"
+    },
+    {
+      "kitap": "095",
+      "tur": "Felsefe",
+      "raf": "F-10 / 095",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Felsefenin Tesellisi",
+      "yazar": "Boethius"
+    },
+    {
+      "kitap": "096",
+      "tur": "Roman",
+      "raf": "R-10 / 096",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Körlük",
+      "yazar": "José Saramago"
+    },
+    {
+      "kitap": "097",
+      "tur": "Roman",
+      "raf": "R-10 / 097",
+      "stok": "3",
+      "mevcut": "3",
+      "ad": "Görmek",
+      "yazar": "José Saramago"
+    },
+    {
+      "kitap": "098",
+      "tur": "Bilim",
+      "raf": "B-10 / 098",
+      "stok": "4",
+      "mevcut": "4",
+      "ad": "Türlerin Kökeni",
+      "yazar": "Charles Darwin"
+    },
+    {
+      "kitap": "099",
+      "tur": "Bilim",
+      "raf": "B-10 / 099",
+      "stok": "5",
+      "mevcut": "5",
+      "ad": "Bencil Gen",
+      "yazar": "Richard Dawkins"
+    },
+    {
+      "kitap": "100",
+      "tur": "Bilim",
+      "raf": "B-10 / 100",
+      "stok": "2",
+      "mevcut": "2",
+      "ad": "Sessiz Bahar",
+      "yazar": "Rachel Carson"
+    }
+  ],
+  "koltuklar": [
+    {
+      "koltuk": "B01",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B02",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B03",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B04",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B05",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B06",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B07",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B08",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B09",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B10",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B11",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B12",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B13",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B14",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B15",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B16",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B17",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B18",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B19",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B20",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B21",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B22",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B23",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B24",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B25",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B26",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B27",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B28",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B29",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B30",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B31",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B32",
+      "kat": "1",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "O01",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O02",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O03",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O04",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O05",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O06",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O07",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O08",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O09",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O10",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O11",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O12",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O13",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O14",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O15",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O16",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O17",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O18",
+      "kat": "1",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "B33",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B34",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B35",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B36",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B37",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B38",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B39",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B40",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B41",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B42",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B43",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B44",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B45",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B46",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B47",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B48",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B49",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B50",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B51",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B52",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B53",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B54",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B55",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B56",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B57",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B58",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B59",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B60",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B61",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B62",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B63",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B64",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B65",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B66",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B67",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B68",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B69",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B70",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B71",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "B72",
+      "kat": "2",
+      "alan": "Bireysel"
+    },
+    {
+      "koltuk": "O19",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O20",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O21",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O22",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O23",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O24",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O25",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O26",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O27",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O28",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O29",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O30",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O31",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O32",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O33",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O34",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O35",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O36",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O37",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O38",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O39",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O40",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O41",
+      "kat": "2",
+      "alan": "Ortak"
+    },
+    {
+      "koltuk": "O42",
+      "kat": "2",
+      "alan": "Ortak"
+    }
+  ]
+}

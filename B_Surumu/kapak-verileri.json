@@ -1,0 +1,540 @@
+{
+  "001": {
+    "kapak": "https://covers.openlibrary.org/b/id/10848013-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24327596W"
+  },
+  "002": {
+    "kapak": "https://covers.openlibrary.org/b/id/10849662-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL12812790W"
+  },
+  "003": {
+    "kapak": "https://covers.openlibrary.org/b/id/10849637-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24328916W"
+  },
+  "004": {
+    "kapak": "https://covers.openlibrary.org/b/id/12354821-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26405671W"
+  },
+  "005": {
+    "kapak": "https://covers.openlibrary.org/b/id/6878782-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL8911550W"
+  },
+  "006": {
+    "kapak": "https://covers.openlibrary.org/b/id/8730101-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL12811494W"
+  },
+  "007": {
+    "kapak": "https://covers.openlibrary.org/b/id/15591045-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL4768877W"
+  },
+  "008": {
+    "kapak": "https://covers.openlibrary.org/b/id/4456601-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL63283W"
+  },
+  "009": {
+    "kapak": "https://covers.openlibrary.org/b/id/3178145-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL386941W"
+  },
+  "010": {
+    "kapak": "https://covers.openlibrary.org/b/id/12958080-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL7648517W"
+  },
+  "011": {
+    "kapak": "https://covers.openlibrary.org/b/id/12299291-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26357195W"
+  },
+  "012": {
+    "kapak": "https://covers.openlibrary.org/b/id/10848921-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24328276W"
+  },
+  "013": {
+    "kapak": "https://covers.openlibrary.org/b/id/10849165-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24328501W"
+  },
+  "014": {
+    "kapak": "https://covers.openlibrary.org/b/id/10848967-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24328317W"
+  },
+  "015": {
+    "kapak": "https://covers.openlibrary.org/b/id/12957633-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL14040767W"
+  },
+  "016": {
+    "kapak": "https://covers.openlibrary.org/b/id/6954272-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL1596518W"
+  },
+  "017": {
+    "kapak": "https://covers.openlibrary.org/b/id/10865422-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24341847W"
+  },
+  "019": {
+    "kapak": "https://covers.openlibrary.org/b/id/12316236-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26371466W"
+  },
+  "020": {
+    "kapak": "https://covers.openlibrary.org/b/id/12316227-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26371459W"
+  },
+  "021": {
+    "kapak": "https://covers.openlibrary.org/b/id/12267199-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26265481W"
+  },
+  "023": {
+    "kapak": "https://covers.openlibrary.org/b/id/12307643-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26364335W"
+  },
+  "024": {
+    "kapak": "https://covers.openlibrary.org/b/id/12115318-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26156866W"
+  },
+  "025": {
+    "kapak": "https://covers.openlibrary.org/b/id/9267242-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL1168083W"
+  },
+  "026": {
+    "kapak": "https://covers.openlibrary.org/b/id/12993656-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL103123W"
+  },
+  "027": {
+    "kapak": "https://covers.openlibrary.org/b/id/11120906-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24499522W"
+  },
+  "028": {
+    "kapak": "https://covers.openlibrary.org/b/id/11481354-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL893414W"
+  },
+  "031": {
+    "kapak": "https://covers.openlibrary.org/b/id/12119124-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26160344W"
+  },
+  "032": {
+    "kapak": "https://covers.openlibrary.org/b/id/12119243-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26160451W"
+  },
+  "033": {
+    "kapak": "https://covers.openlibrary.org/b/id/12112352-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26154143W"
+  },
+  "038": {
+    "kapak": "https://covers.openlibrary.org/b/id/10851169-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24330287W"
+  },
+  "039": {
+    "kapak": "https://covers.openlibrary.org/b/id/12239982-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26239889W"
+  },
+  "040": {
+    "kapak": "https://covers.openlibrary.org/b/id/8235363-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL1095427W"
+  },
+  "041": {
+    "kapak": "https://covers.openlibrary.org/b/id/9223765-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL144822W"
+  },
+  "042": {
+    "kapak": "https://covers.openlibrary.org/b/id/12298169-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26355083W"
+  },
+  "043": {
+    "kapak": "https://covers.openlibrary.org/b/id/12296155-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26344277W"
+  },
+  "044": {
+    "kapak": "https://covers.openlibrary.org/b/id/12198823-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26202098W"
+  },
+  "046": {
+    "kapak": "https://covers.openlibrary.org/b/id/12199083-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26202348W"
+  },
+  "055": {
+    "kapak": "https://covers.openlibrary.org/b/id/12993424-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL893707W"
+  },
+  "056": {
+    "kapak": "https://covers.openlibrary.org/b/id/12114962-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26156532W"
+  },
+  "057": {
+    "kapak": "https://covers.openlibrary.org/b/id/12315032-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26370377W"
+  },
+  "058": {
+    "kapak": "https://covers.openlibrary.org/b/id/12259469-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26258268W"
+  },
+  "059": {
+    "kapak": "https://covers.openlibrary.org/b/id/368541-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL45089W"
+  },
+  "061": {
+    "kapak": "https://covers.openlibrary.org/b/id/13300802-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL8193478W"
+  },
+  "064": {
+    "kapak": "https://covers.openlibrary.org/b/id/12269069-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26267232W"
+  },
+  "065": {
+    "kapak": "https://covers.openlibrary.org/b/id/12504056-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26750531W"
+  },
+  "066": {
+    "kapak": "https://covers.openlibrary.org/b/id/15266215-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26860869W"
+  },
+  "067": {
+    "kapak": "https://covers.openlibrary.org/b/id/10849103-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24328443W"
+  },
+  "068": {
+    "kapak": "https://covers.openlibrary.org/b/id/12254665-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26253687W"
+  },
+  "069": {
+    "kapak": "https://covers.openlibrary.org/b/id/12248543-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26247965W"
+  },
+  "070": {
+    "kapak": "https://covers.openlibrary.org/b/id/12122935-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26163902W"
+  },
+  "071": {
+    "kapak": "https://covers.openlibrary.org/b/id/12313764-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL109524W"
+  },
+  "076": {
+    "kapak": "https://covers.openlibrary.org/b/id/12209010-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26211630W"
+  },
+  "077": {
+    "kapak": "https://covers.openlibrary.org/b/id/12302991-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26360086W"
+  },
+  "080": {
+    "kapak": "https://covers.openlibrary.org/b/id/12121659-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26162709W"
+  },
+  "082": {
+    "kapak": "https://covers.openlibrary.org/b/id/12348147-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26399472W"
+  },
+  "085": {
+    "kapak": "https://covers.openlibrary.org/b/id/12222555-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26223520W"
+  },
+  "086": {
+    "kapak": "https://covers.openlibrary.org/b/id/12214270-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26215735W"
+  },
+  "088": {
+    "kapak": "https://covers.openlibrary.org/b/id/12321529-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26376121W"
+  },
+  "091": {
+    "kapak": "https://covers.openlibrary.org/b/id/10950908-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24408345W"
+  },
+  "093": {
+    "kapak": "https://covers.openlibrary.org/b/id/12198954-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26202226W"
+  },
+  "095": {
+    "kapak": "https://covers.openlibrary.org/b/id/12207486-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26210482W"
+  },
+  "098": {
+    "kapak": "https://covers.openlibrary.org/b/id/12228522-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26229106W"
+  },
+  "029": {
+    "kapak": "https://covers.openlibrary.org/b/id/12385229-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL46241W",
+    "kapakBaskiAdi": "I, Robot"
+  },
+  "030": {
+    "kapak": "https://covers.openlibrary.org/b/id/14612610-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL46125W",
+    "kapakBaskiAdi": "Foundation"
+  },
+  "034": {
+    "kapak": "https://covers.openlibrary.org/b/id/15183762-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL45018229W",
+    "kapakBaskiAdi": "Crime and Punishment"
+  },
+  "035": {
+    "kapak": "https://covers.openlibrary.org/b/id/15278330-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL46494194W",
+    "kapakBaskiAdi": "Notes From Underground"
+  },
+  "036": {
+    "kapak": "https://covers.openlibrary.org/b/id/15310602-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL44552713W",
+    "kapakBaskiAdi": "Anna Karenina"
+  },
+  "047": {
+    "kapak": "https://covers.openlibrary.org/b/id/10563354-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL19671516W",
+    "kapakBaskiAdi": "Sophie's world"
+  },
+  "048": {
+    "kapak": "https://covers.openlibrary.org/b/id/1007630-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL7920347W",
+    "kapakBaskiAdi": "The Elegant Universe"
+  },
+  "049": {
+    "kapak": "https://covers.openlibrary.org/b/id/10432365-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL1892617W",
+    "kapakBaskiAdi": "A Brief History of Time"
+  },
+  "050": {
+    "kapak": "https://covers.openlibrary.org/b/id/8283901-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL15829966W",
+    "kapakBaskiAdi": "Cosmos"
+  },
+  "053": {
+    "kapak": "https://covers.openlibrary.org/b/id/12621906-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL267171W",
+    "kapakBaskiAdi": "War and Peace"
+  },
+  "060": {
+    "kapak": "https://covers.openlibrary.org/b/id/12717083-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL20600W",
+    "kapakBaskiAdi": "Gulliver's Travels"
+  },
+  "062": {
+    "kapak": "https://covers.openlibrary.org/b/id/13322313-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL8721462W",
+    "kapakBaskiAdi": "Great Expectations"
+  },
+  "063": {
+    "kapak": "https://covers.openlibrary.org/b/id/12818862-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL21177W",
+    "kapakBaskiAdi": "Wuthering Heights"
+  },
+  "072": {
+    "kapak": "https://covers.openlibrary.org/b/id/12986869-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL2163649W",
+    "kapakBaskiAdi": "The Hitchhiker's Guide to the Galaxy"
+  },
+  "073": {
+    "kapak": "https://covers.openlibrary.org/b/id/11447888-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL17091839W",
+    "kapakBaskiAdi": "The Martian"
+  },
+  "074": {
+    "kapak": "https://covers.openlibrary.org/b/id/6979680-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL59863W",
+    "kapakBaskiAdi": "The Dispossessed"
+  },
+  "075": {
+    "kapak": "https://covers.openlibrary.org/b/id/10618463-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL59800W",
+    "kapakBaskiAdi": "The Left Hand of Darkness"
+  },
+  "078": {
+    "kapak": "https://covers.openlibrary.org/b/id/12715902-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL23205W",
+    "kapakBaskiAdi": "The Grapes of Wrath"
+  },
+  "079": {
+    "kapak": "https://covers.openlibrary.org/b/id/14319003-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL23204W",
+    "kapakBaskiAdi": "Of Mice and Men"
+  },
+  "081": {
+    "kapak": "https://covers.openlibrary.org/b/id/14910748-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL43043884W",
+    "kapakBaskiAdi": "The Trial"
+  },
+  "083": {
+    "kapak": "https://covers.openlibrary.org/b/id/15654278-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL47015270W",
+    "kapakBaskiAdi": "letter from an unknown woman"
+  },
+  "087": {
+    "kapak": "https://covers.openlibrary.org/b/id/14351077-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL3140822W",
+    "kapakBaskiAdi": "To Kill a Mockingbird"
+  },
+  "089": {
+    "kapak": "https://covers.openlibrary.org/b/id/6501579-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL3335291W",
+    "kapakBaskiAdi": "Franny and Zooey"
+  },
+  "090": {
+    "kapak": "https://covers.openlibrary.org/b/id/9273490-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL3335245W",
+    "kapakBaskiAdi": "The Catcher in the Rye"
+  },
+  "092": {
+    "kapak": "https://covers.openlibrary.org/b/id/2821527-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL67497W",
+    "kapakBaskiAdi": "On Friendship"
+  },
+  "096": {
+    "kapak": "https://covers.openlibrary.org/b/id/15515924-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL33699894W",
+    "kapakBaskiAdi": "Blindness"
+  },
+  "097": {
+    "kapak": "https://covers.openlibrary.org/b/id/14516362-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL25048623W",
+    "kapakBaskiAdi": "Seeing"
+  },
+  "099": {
+    "kapak": "https://covers.openlibrary.org/b/id/133936-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL1966488W",
+    "kapakBaskiAdi": "The Selfish Gene"
+  },
+  "100": {
+    "kapak": "https://covers.openlibrary.org/b/id/3825693-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL1884862W",
+    "kapakBaskiAdi": "Silent Spring"
+  },
+  "022": {
+    "kapak": "https://covers.openlibrary.org/b/id/12209590-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL26212043W",
+    "kapakBaskiAdi": "Dede Korkut Hikayeleri"
+  },
+  "051": {
+    "kapak": "https://covers.openlibrary.org/b/id/11263774-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24600223W",
+    "kapakBaskiAdi": "The Brothers Karamazov"
+  },
+  "052": {
+    "kapak": "https://covers.openlibrary.org/b/id/10249475-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL20906897W",
+    "kapakBaskiAdi": "The Idiot"
+  },
+  "054": {
+    "kapak": "https://covers.openlibrary.org/b/id/11149397-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24519774W",
+    "kapakBaskiAdi": "Fathers and Sons"
+  },
+  "084": {
+    "kapak": "https://covers.openlibrary.org/b/id/5548285-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL28429W",
+    "kapakBaskiAdi": "Schachnovelle"
+  },
+  "018": {
+    "kapak": "https://covers.openlibrary.org/b/id/11451052-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL10641950W",
+    "kapakBaskiAdi": "Memleket hikâyeleri"
+  },
+  "037": {
+    "kapak": "https://covers.openlibrary.org/b/id/11364549-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL24667176W",
+    "kapakBaskiAdi": "What Men Live by"
+  },
+  "045": {
+    "kapak": "https://covers.openlibrary.org/b/id/15051571-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL38438319W",
+    "kapakBaskiAdi": "The Republic of Plato"
+  },
+  "094": {
+    "kapak": "https://covers.openlibrary.org/b/id/14405773-M.jpg?default=false",
+    "kapakKaynak": "Open Library",
+    "kapakBaglanti": "https://openlibrary.org/works/OL51821W",
+    "kapakBaskiAdi": "Apology of Socrates and Crito and a part of the Phaedo"
+  }
+}

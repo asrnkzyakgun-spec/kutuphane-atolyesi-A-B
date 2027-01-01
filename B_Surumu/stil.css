@@ -1,0 +1,792 @@
+/* =========================================================
+   Tema Değişkenleri
+   ========================================================= */
+:root {
+    color-scheme: light;
+
+    --arkaplan: #f7f7f7;
+    --yazi: #292529;
+    --soluk-yazi: #625b60;
+
+    --ust-arkaplan: #701f35;
+    --ust-kenar: #c7a24d;
+    --konum-yazi: #f1dce1;
+    --menu-hover: #94364e;
+
+    --ana-renk: #701f35;
+    --ana-renk-hover: #94364e;
+    --vurgu-yazi: #701f35;
+    --tarihce-vurgu: #701f35;
+
+    --yuzey: #ffffff;
+    --alt-yuzey: #fafafa;
+    --bilgi-yuzey: #f2f5f8;
+    --ikinci-bilgi-yuzey: #faf6e9;
+    --tablo-baslik: #f3e5c0;
+
+    --kenar: #ded9dc;
+    --hr-renk: #c8b9be;
+
+    --form-arkaplan: #ffffff;
+    --form-kenar: #bdb7bb;
+    --odak-renk: #415d79;
+
+    --kayit-arkaplan: #e0c37a;
+    --kayit-yazi: #39251c;
+    --giris-arkaplan: #415d79;
+    --nav-ozel-hover: brightness(0.92);
+
+    --tema-buton-arkaplan: #f3e5c0;
+    --tema-buton-yazi: #4c2331;
+
+    --secili-cerceve: #415d79;
+    --basari-renk: #286343;
+    --hata-renk: #ae182b;
+}
+
+.koyu {
+    color-scheme: dark;
+
+    --arkaplan: #101014;
+    --yazi: #f0edf0;
+    --soluk-yazi: #c6c1ca;
+
+    --ust-arkaplan: #4e1427;
+    --ust-kenar: #722c43;
+    --menu-hover: #7a2741;
+
+    --ana-renk: #87354e;
+    --ana-renk-hover: #a0425f;
+    --vurgu-yazi: #e9a7b8;
+    --tarihce-vurgu: #a54562;
+
+    --yuzey: #171923;
+    --alt-yuzey: #1e2638;
+    --bilgi-yuzey: #1e2638;
+    --ikinci-bilgi-yuzey: #351d2a;
+    --tablo-baslik: #351d2a;
+
+    --kenar: #333a4b;
+    --hr-renk: #50546a;
+
+    --form-arkaplan: #151925;
+    --form-kenar: #56627a;
+    --odak-renk: #a9b9d0;
+
+    --kayit-arkaplan: #273956;
+    --kayit-yazi: #ffffff;
+    --giris-arkaplan: #273956;
+    --nav-ozel-hover: brightness(1.22);
+
+    --tema-buton-arkaplan: #273956;
+    --tema-buton-yazi: #ffffff;
+
+    --secili-cerceve: #a9b9d0;
+    --basari-renk: #a4deba;
+    --hata-renk: #ff9b9b;
+}
+
+/* =========================================================
+   Temel Kurallar
+   ========================================================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--arkaplan);
+    color: var(--yazi);
+    font-family: Arial, sans-serif;
+    line-height: 1.55;
+}
+
+h1 {
+    font-size: 30px;
+    margin: 0 0 15px;
+}
+
+h2,
+h3 {
+    margin-top: 0;
+}
+
+img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+}
+
+main {
+    padding: 25px 3%;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--hr-renk);
+    width: 94%;
+}
+
+/* Ortak Flex Kapsayıcılar */
+nav,
+footer,
+.masalar,
+.koltuklar,
+.ana-baglantilar,
+.kitap-duzen,
+.rezervasyon-bilgi,
+.fotograflar,
+.kurumsal-bilgiler,
+.rezervasyon-kartlari {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* =========================================================
+   Üst Başlık ve Menü
+   ========================================================= */
+header {
+    background: var(--ust-arkaplan);
+    color: #ffffff;
+    text-align: center;
+    padding: 24px 16px 18px;
+    border-bottom: 4px solid var(--ust-kenar);
+}
+
+.konum {
+    margin: -10px 0 16px;
+    font-size: 14px;
+    color: var(--konum-yazi);
+}
+
+nav {
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 15px;
+    padding: 8px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus {
+    background: var(--menu-hover);
+}
+
+nav a.aktif {
+    text-decoration: underline;
+}
+
+nav a[href="kayit-ol.html"] {
+    background: var(--kayit-arkaplan);
+    color: var(--kayit-yazi);
+}
+
+nav a[href="giris-yap.html"] {
+    background: var(--giris-arkaplan);
+    color: #ffffff;
+}
+
+nav a[href="kayit-ol.html"]:hover,
+nav a[href="kayit-ol.html"]:focus,
+nav a[href="giris-yap.html"]:hover,
+nav a[href="giris-yap.html"]:focus {
+    filter: var(--nav-ozel-hover);
+}
+
+/* =========================================================
+   Kartlar ve Giriş Alanı
+   ========================================================= */
+.kutu,
+.giris-alani,
+.kitap-kutu,
+.masa,
+.rezervasyon-bilgi,
+.rezervasyon-karti {
+    border: 1px solid var(--kenar);
+    border-radius: 5px;
+}
+
+.kutu,
+.giris-alani {
+    background: var(--yuzey);
+    margin-bottom: 22px;
+}
+
+.kutu {
+    border-top: 3px solid var(--ana-renk);
+    padding: 28px;
+}
+
+.kutu h2,
+.giris-yazi h2,
+.kutu a,
+footer a,
+.fotograflar figcaption {
+    color: var(--vurgu-yazi);
+}
+
+.giris-alani {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+}
+
+.giris-alani img {
+    width: 48%;
+    height: 310px;
+    object-fit: cover;
+}
+
+.giris-yazi {
+    flex: 1;
+    min-width: 0;
+}
+
+.giris-yazi h2 {
+    font-size: 28px;
+    line-height: 1.25;
+}
+
+.ana-baglantilar {
+    gap: 10px;
+}
+
+.ana-baglantilar a,
+.rezervasyon-buton,
+.kutu .ana-baglantilar a,
+.kutu .rezervasyon-buton {
+    background: var(--ana-renk);
+    color: #ffffff;
+    padding: 10px 13px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.kutu .rezervasyon-buton {
+    display: inline-block;
+    padding: 12px 16px;
+}
+
+.ana-baglantilar a:hover,
+.ana-baglantilar a:focus,
+.rezervasyon-buton:hover,
+.rezervasyon-buton:focus,
+.kutu .ana-baglantilar a:hover,
+.kutu .rezervasyon-buton:hover {
+    background: var(--ana-renk-hover);
+}
+
+.saat-bilgisi,
+.not,
+.alt-not {
+    font-size: 13px;
+    color: var(--soluk-yazi);
+}
+
+/* =========================================================
+   Formlar ve Butonlar
+   ========================================================= */
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin: 12px 0 6px;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid var(--form-kenar);
+    border-radius: 4px;
+    background: var(--form-arkaplan);
+    color: var(--yazi);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--odak-renk);
+}
+
+button {
+    padding: 10px 15px;
+    margin-top: 12px;
+    font: inherit;
+    cursor: pointer;
+    background: var(--ana-renk);
+    color: #ffffff;
+    border: 0;
+    border-radius: 4px;
+}
+
+button:hover {
+    opacity: 0.88;
+}
+
+#temaButonu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    background: var(--tema-buton-arkaplan);
+    color: var(--tema-buton-yazi);
+    border-radius: 50%;
+    font-size: 22px;
+    line-height: 1;
+}
+
+.form-sayfasi form {
+    max-width: 950px;
+}
+
+.basarili {
+    color: var(--basari-renk);
+}
+
+.hata {
+    color: var(--hata-renk);
+}
+
+/* =========================================================
+   Rezervasyon ve Kitap Arama
+   ========================================================= */
+.kitap-duzen,
+.rezervasyon-bilgi,
+.rezervasyon-kartlari {
+    gap: 20px;
+}
+
+.kitap-kutu,
+.masa,
+.rezervasyon-karti {
+    flex: 1;
+    background: var(--alt-yuzey);
+}
+
+.kitap-kutu {
+    min-width: 260px;
+    padding: 20px;
+}
+
+.masa {
+    min-width: 160px;
+    padding: 15px;
+}
+
+.masa h4 {
+    margin: 6px 0 10px;
+}
+
+.rezervasyon-kartlari {
+    margin: 24px 0;
+}
+
+.rezervasyon-karti {
+    min-width: 230px;
+    padding: 24px;
+    border-top: 3px solid var(--ana-renk);
+}
+
+.rezervasyon-bilgi {
+    align-items: center;
+    justify-content: space-between;
+    background: var(--bilgi-yuzey);
+    padding: 15px 18px;
+    margin-bottom: 24px;
+}
+
+.rezervasyon-bilgi label {
+    margin-top: 0;
+}
+
+.rezervasyon-bilgi p {
+    margin: 5px 0;
+}
+
+.koltuk-formu {
+    border-top: 1px solid var(--kenar);
+    padding-top: 22px;
+    margin-top: 25px;
+    max-width: 560px;
+}
+
+.koltuklar {
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.koltuklar button {
+    width: 44px;
+    min-height: 40px;
+    padding: 5px;
+    margin: 0;
+    background: #286343;
+}
+
+.koltuklar button.dolu {
+    background: #a72020;
+}
+
+.koltuklar button.secili {
+    outline: 3px solid var(--secili-cerceve);
+    outline-offset: 1px;
+}
+
+/* Salon Krokisi */
+.kroki {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 24px;
+}
+
+.kroki-koltuk {
+    position: absolute;
+    left: 0;
+    top: 0;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.8%;
+    aspect-ratio: 1;
+    margin: 0;
+    padding: 0;
+    border-radius: 50%;
+    background: #286343;
+    color: #ffffff;
+    font-size: 12px;
+    line-height: 1;
+}
+
+.kroki-koltuk.kirmizi-insan {
+    background: #fff2ee;
+    border: 1px solid #b31d28;
+    color: #a81723;
+}
+
+.insan {
+    display: block;
+    position: absolute;
+    top: 10%;
+    bottom: 10%;
+    left: 23%;
+    right: 23%;
+}
+
+.insan::before,
+.insan::after {
+    content: "";
+    position: absolute;
+    background: #bd202c;
+}
+
+.insan::before {
+    top: 1%;
+    left: 25%;
+    width: 50%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+
+.insan::after {
+    bottom: 7%;
+    left: 0;
+    width: 100%;
+    height: 48%;
+    border-radius: 50% 50% 12% 12%;
+}
+
+#aramaSonuc {
+    max-height: 340px;
+    overflow: auto;
+    margin-top: 12px;
+    list-style: none;
+    padding-left: 0;
+}
+
+#aramaSonuc li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 5px;
+    border-bottom: 1px solid var(--kenar);
+}
+
+#aramaSonuc button {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 13px;
+    padding: 5px 10px;
+    margin: 0;
+}
+
+.kayitlar {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================================
+   Fotoğraflar, Tarihçe, Tablo ve SSS
+   ========================================================= */
+.fotograflar {
+    gap: 16px;
+    margin: 24px 0 30px;
+}
+
+.fotograflar figure {
+    flex: 1;
+    min-width: 175px;
+    margin: 0;
+}
+
+.fotograflar img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.fotograflar figcaption {
+    padding: 6px 0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#tarihce {
+    padding: 30px;
+}
+
+#tarihce h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+#tarihce h3 {
+    margin-top: 20px;
+}
+
+#tarihce p,
+#tarihce li {
+    line-height: 1.65;
+}
+
+#tarihce .tarihce-giris {
+    font-size: 17px;
+    margin-bottom: 26px;
+}
+
+.tarihce-donem {
+    padding: 20px 22px;
+    margin: 18px 0;
+    background: var(--alt-yuzey);
+    border-left: 3px solid var(--tarihce-vurgu);
+    border-bottom: 1px solid var(--kenar);
+    border-radius: 0 4px 4px 0;
+}
+
+#tarihce .tarihce-donem h3,
+#tarihce .kurumsal-bilgiler h3 {
+    margin: 0 0 12px;
+}
+
+#tarihce .tarihce-donem p,
+#tarihce .kurumsal-bilgiler p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+.kurumsal-bilgiler {
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.kurumsal-bilgiler > div {
+    flex: 1;
+    min-width: 210px;
+    background: var(--bilgi-yuzey);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.kurumsal-bilgiler > div:nth-child(2) {
+    background: var(--ikinci-bilgi-yuzey);
+}
+
+#tarihce ul {
+    padding-left: 24px;
+    margin-bottom: 22px;
+}
+
+#tarihce li {
+    margin-bottom: 8px;
+}
+
+.saatler {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 550px;
+}
+
+.saatler th,
+.saatler td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid var(--kenar);
+}
+
+.saatler th {
+    background: var(--tablo-baslik);
+}
+
+.sorular h3 {
+    margin: 20px 0 5px;
+    font-size: 17px;
+}
+
+.sorular p {
+    margin: 0 0 14px;
+}
+
+/* =========================================================
+   Alt Bilgi
+   ========================================================= */
+footer {
+    padding: 24px 3%;
+    justify-content: space-between;
+}
+
+footer > div {
+    flex: 1;
+    min-width: 210px;
+}
+
+footer p {
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+footer a {
+    display: block;
+    margin: 8px 0;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.alt-not {
+    text-align: center;
+    padding: 12px;
+}
+
+.alt-not a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* =========================================================
+   Mobil Uyum
+   ========================================================= */
+@media (max-width: 700px) {
+    .giris-alani {
+        display: block;
+    }
+
+    .giris-alani img {
+        width: 100%;
+        height: 220px;
+        margin-bottom: 18px;
+    }
+
+    .kroki-koltuk {
+        font-size: 9px;
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 15px 12px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 6px;
+        font-size: 14px;
+    }
+
+    .masa,
+    .kitap-kutu,
+    .fotograflar figure,
+    .kurumsal-bilgiler > div,
+    .rezervasyon-karti {
+        flex-basis: 100%;
+        min-width: 0;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+
+    .kutu,
+    .kitap-kutu,
+    #tarihce {
+        padding: 15px;
+    }
+
+    .rezervasyon-karti {
+        padding: 18px;
+    }
+
+    .tarihce-donem {
+        padding: 16px;
+    }
+
+    .kutu .rezervasyon-buton {
+        display: block;
+        text-align: center;
+    }
+
+    .rezervasyon-bilgi > div,
+    .koltuk-formu {
+        width: 100%;
+        min-width: 0;
+    }
+
+    input,
+    select,
+    textarea,
+    button {
+        font-size: 16px;
+    }
+
+    .koltuklar button {
+        min-height: 44px;
+    }
+
+    .kroki-koltuk {
+        font-size: 7px;
+    }
+
+    .fotograflar img {
+        height: 210px;
+    }
+}

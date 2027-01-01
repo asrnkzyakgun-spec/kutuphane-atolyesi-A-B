@@ -1,0 +1,8 @@
+﻿B SÜRÜMÜ – yerel çalıştırma
+
+1. Node.js 24 veya daha yeni bir sürüm kurulu olmalıdır.
+2. Bu klasörü açıp baslat.bat dosyasına çift tıklayın. Alternatif olarak klasörde PowerShell açıp node sunucu.js yazın.
+3. Tarayıcıdan http://localhost:3000 adresini açın. Terminali açık tutun.
+4. Program ilk çalışmada SQLite veritabanını oluşturur. Mevcut kullanıcı verileri pakete eklenmemiştir.
+5. Geçici internet yayını için ayrı terminalde cloudflared tunnel --url http://localhost:3000 komutunu çalıştırın. Daha sonra yerel sunucuyu durdurup INTERNET_BASLAT.bat dosyasını çalıştırarak yeni adresi girin. Tünel ve sunucu açık kalmalıdır.
+6. Gerçek kişisel bilgi veya gerçek parola yerine örnek hesap kullanın.
