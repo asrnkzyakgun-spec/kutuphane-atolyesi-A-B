@@ -1,0 +1,5 @@
+Kütüphane Atölyesi - Web tasarımı öğrenme çalışması
+
+Bu proje kurgusal bir kütüphaneyi tanıtır. Kurumun tarihçesi, adresi ve .example uzantılı e-posta adresi gerçek bir hizmete ait değildir. İki galeri görseli yapay zekâ ile üretilmiştir. Proje yapay zekâ desteğiyle hazırlanmış bir öğrenme örneğidir, bağımsız A teslimi değildir.
+
+Kitap ve koltuk işlemleri aynı sayfa açıkken dizilerle çalışır. LocalStorage, SessionStorage, sunucu veya veritabanı kullanılmamıştır. Üyelik ve giriş formları alan kontrolü yapar; gerçek hesap açmaz. İletişim formu mesaj taslağı oluşturur, e-posta göndermez.

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ana Sayfa - Kütüphane Atölyesi</title>
+<link rel="stylesheet" href="stil.css"> </head>
+<body onload="hazirla()">
+<header> <h1>Kütüphane Atölyesi</h1>
+<p class="konum">Kadıköy, İstanbul</p>
+<nav aria-label="Ana menü"> <a href="index.html" class="aktif" aria-current="page">Ana Sayfa</a>
+<a href="kitap-rezervasyonu.html">Kitap Rezervasyonu</a> <a href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonu</a>
+<a href="rezervasyonlarim.html">Rezervasyonlarım</a> <a href="iletisim.html">Bize Ulaş</a>
+<a href="kayit-ol.html">Kayıt Ol</a> <a href="giris-yap.html">Giriş Yap</a>
+<button id="temaButonu" type="button" onclick="temaDegistir()" aria-pressed="false" aria-label="Karanlık temaya geç" title="Karanlık temaya geç">🌙</button> </nav> </header>
+<main> <div class="giris-alani">
+<img src="salon.jpg" alt="Kütüphane çalışma salonu">
+<div class="giris-yazi"> <h2>Kütüphanemize Hoş Geldiniz</h2>
+<p>Kitaplarımızı inceleyin veya çalışma salonumuzda size uygun bir yer ayırın.</p>
+<div class="ana-baglantilar"> <a href="kitap-rezervasyonu.html">Kitap Ayırt</a>
+<a href="kutuphane-rezervasyonu.html">Çalışma Yeri Ayır</a> </div>
+<p class="saat-bilgisi">Hafta içi 09.00–20.00 · Hafta sonu 10.00–18.00</p> </div> </div>
+<div class="kutu" id="tarihce"> <h2>Kütüphanemizin Tarihçesi</h2>
+<p class="tarihce-giris">Kadıköy'de başlayan Kütüphane Atölyesi'nin kuruluşundan bugüne uzanan hikâyesi, okuma kültürünü geliştirme ve herkes için düzenli bir çalışma ortamı sağlama amacı üzerine kurulmuştur.</p>
+<div class="fotograflar"> <figure>
+<img src="kitaplik.png" alt="Kitaplarla dolu kütüphane rafları">
+<figcaption>Kitap koleksiyonu</figcaption> </figure>
+<figure> <img src="okuma.png" alt="Sessiz kütüphane okuma masaları">
+<figcaption>Bireysel çalışma alanı</figcaption> </figure> </div>
+<div class="tarihce-donem"> <h3>2010 — Kuruluş</h3>
+<p>Kütüphane Atölyesi, İstanbul'un Kadıköy ilçesinde bilgiye erişimi kolaylaştırmak amacıyla kuruldu. İlk yıllarında küçük bir kitaplık ve sınırlı sayıda çalışma masasıyla öğrencilere sessiz bir ortam sundu.</p> </div>
+<div class="tarihce-donem"> <h3>2014 — Koleksiyonun Gelişimi</h3>
+<p>Artan ziyaretçi ilgisiyle birlikte kitap koleksiyonu yeniden düzenlendi. Türk ve dünya edebiyatından seçilmiş eserler okuyucularla buluşturuldu ve kütüphane, araştırma yapmak isteyen ziyaretçiler için bir çalışma merkezine dönüştü.</p> </div>
+<div class="tarihce-donem"> <h3>2018 — Çalışma Salonunun Yenilenmesi</h3>
+<p>Salon düzenlemesiyle 32 bireysel çalışma koltuğu ve üç ortak masada 18 koltuk oluşturuldu. Aydınlatma, oturma düzeni ve rafların yerleşimi ziyaretçilerin konforu gözetilerek planlandı. Toplam 50 çalışma koltuğuna ulaşıldı.</p> </div>
+<div class="tarihce-donem"> <h3>2023 — Dijital Dönüşüm</h3>
+<p>Kitap kataloğu ve rezervasyon işlemlerinin dijital ortama taşınmasına yönelik çalışmalar başladı. Ziyaretçilerin kitap araması, uygun koltukları incelemesi ve tarih seçerek rezervasyon planlaması hedeflendi.</p> </div>
+<div class="tarihce-donem"> <h3>Günümüzde Kütüphane Atölyesi</h3>
+<p>50 eserlik seçilmiş kitap koleksiyonumuz ve 50 kişilik çalışma alanımız ile okuma, araştırma ve bireysel gelişimi destekliyoruz. Önceliğimiz her ziyaretçinin kitaplara kolayca erişebilmesi ve huzurlu bir ortamda çalışabilmesidir.</p> </div>
+<div class="kurumsal-bilgiler"> <div>
+<h3>Misyonumuz</h3>
+<p>Okumayı, araştırmayı ve yaşam boyu öğrenmeyi teşvik etmek; öğrenciler ile kitapseverlere erişilebilir, düzenli ve verimli bir çalışma ortamı sunmaktır.</p> </div>
+<div> <h3>Vizyonumuz</h3>
+<p>Geleneksel kütüphane kültürünü dijital hizmetlerle bir araya getirerek bilgiye erişimi kolaylaştıran bir kütüphane anlayışını geliştirmektir.</p> </div> </div>
+<h3>Hizmetlerimiz</h3>
+<ul> <li>Türk ve dünya edebiyatı kitap koleksiyonu</li>
+<li>Kitap arama ve tarih seçerek rezervasyon oluşturma</li> <li>32 bireysel ve 18 ortak çalışma koltuğu</li>
+<li>Çalışma salonu yerleşim planı ve koltuk uygunluk bilgisi</li> <li>Rezervasyon görüntüleme ve iptal işlemleri</li> </ul>
+<h3>Çalışma Saatleri</h3> <p>Pazartesi – Cuma: 09.00–20.00<br>Cumartesi – Pazar: 10.00–18.00</p>
+<h3>Kütüphane Kuralları</h3>
+<ul> <li>Çalışma alanında sessiz olun.</li>
+<li>Kitapları zamanında iade edin.</li> <li>Kullanmayacağınız rezervasyonları iptal edin.</li> </ul> </div>
+<div class="kutu sorular"> <h2>Sık Sorulan Sorular</h2>
+<h3>Çalışma yerimi nasıl seçebilirim?</h3> <p>Rezervasyon sayfasında bir tarih belirleyin. Krokiden ya da numaralı butonlardan boş bir koltuk seçin.</p>
+<h3>Aradığım kitabı nasıl bulurum?</h3> <p>Kitap kataloğuna kitabın veya yazarın adını yazın. Listeden istediğiniz kitabı seçebilirsiniz.</p>
+<h3>Rezervasyonumu iptal edebilir miyim?</h3> <p>Evet. Aynı rezervasyon sayfasında kaydınızı seçip İptal Et butonuna basabilirsiniz.</p> </div> </main>
+<hr>
+<footer> <div>
+<h3>İletişim Bilgileri</h3> <p>
+<strong>Kütüphane Atölyesi</strong><br>
+Caferağa Mahallesi, Kütüphane Atölyesi Sokak No: 12<br>
+Kadıköy / İstanbul </p>
+<p>iletisim@kutuphaneatolyesi.example</p>
+<a href="iletisim.html">Bize Ulaş</a> </div>
+<div> <h3>Çalışma Saatleri</h3>
+<p>Hafta içi: 09.00-20.00</p>
+<p>Hafta sonu: 10.00-18.00</p> </div>
+<div> <h3>Hızlı Bağlantılar</h3>
+<a href="index.html">Ana Sayfa</a> <a href="kitap-rezervasyonu.html">Kitap Rezervasyonu</a>
+<a href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonu</a> <a href="rezervasyonlarim.html">Rezervasyonlarım</a>
+<a href="kayit-ol.html">Kayıt Ol</a> <a href="giris-yap.html">Giriş Yap</a> </div> </footer>
+<p class="alt-not">Kütüphane Atölyesi · Eğitim projesi · <a href="Proje_Bilgisi.txt">Proje ve kaynak bilgileri</a></p>
+<script src="kod.js"></script> </body> </html>

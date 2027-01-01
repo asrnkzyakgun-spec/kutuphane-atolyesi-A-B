@@ -1,0 +1,12 @@
+﻿B SÜRÜMÜ – 26 Aralık 2026 rezervasyon testi
+
+Ayrı bir yerel SQLite test veritabanı ile gerçek sunucu uç noktaları denendi.
+Geçti – Üyelik ve giriş.
+Geçti – Girişsiz rezervasyon isteği engellendi (401).
+Geçti – B01, 28.12.2026 10:00–12:00 için KA-0001 rezervasyonu oluşturuldu.
+Geçti – Aynı zaman aralığında çakışan kayıt engellendi (409).
+Geçti – Sunucu yeniden başlatılınca kayıt listede kaldı.
+Geçti – İptal sonrası aktif rezervasyon listesinden kaldırıldı.
+Geçti – SQLite kaydında durum iptal olarak doğrulandı.
+
+Test veritabanı teslim arşivine eklenmedi.

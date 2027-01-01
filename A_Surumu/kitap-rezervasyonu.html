@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitap Rezervasyonu - Kütüphane Atölyesi</title>
+<link rel="stylesheet" href="stil.css"> </head>
+<body onload="hazirla()">
+<header> <h1>Kütüphane Atölyesi</h1>
+<p class="konum">Kadıköy, İstanbul</p>
+<nav aria-label="Ana menü"> <a href="index.html">Ana Sayfa</a>
+<a href="kitap-rezervasyonu.html" class="aktif" aria-current="page">Kitap Rezervasyonu</a> <a href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonu</a>
+<a href="rezervasyonlarim.html">Rezervasyonlarım</a> <a href="iletisim.html">Bize Ulaş</a>
+<a href="kayit-ol.html">Kayıt Ol</a> <a href="giris-yap.html">Giriş Yap</a>
+<button id="temaButonu" type="button" onclick="temaDegistir()" aria-pressed="false" aria-label="Karanlık temaya geç" title="Karanlık temaya geç">🌙</button> </nav> </header>
+<main> <div class="kutu" id="kitap-rezervasyon">
+<h2>Kitap Rezervasyonu</h2>
+<div class="kitap-duzen"> <div class="kitap-kutu">
+<h3>Rezervasyon Formu</h3>
+<form onsubmit="kitapAyir(); return false;" novalidate> <label for="kitapAd">Ad Soyad</label>
+<input id="kitapAd" type="text" required>
+<label for="kitapSec">Kitap</label> <select id="kitapSec" required></select>
+<label for="kitapTarih">Tarih</label> <input id="kitapTarih" type="date" required>
+<button type="submit">Rezervasyon Yap</button>
+<p id="kitapMesaj" class="basarili" role="status"></p> </form> </div>
+<div class="kitap-kutu"> <h3>Kitap Kataloğu</h3>
+<label for="arama">Kitap veya yazar ara</label> <input id="arama" type="text" placeholder="Örnek: Sabahattin Ali">
+<p id="kitapSayisi" class="not"></p>
+<ul id="aramaSonuc"></ul> </div> </div> </div>
+<div class="kutu"> <h2>Kitap Rezervasyonlarım</h2>
+<p id="kayitlar" class="kayitlar" aria-live="polite">Henüz rezervasyon yok.</p>
+<label for="iptalNo">İptal edilecek rezervasyon</label> <select id="iptalNo">
+<option value="">Rezervasyon seçin</option> </select>
+<button type="button" onclick="iptalEt()">İptal Et</button>
+<p id="iptalMesaj" class="basarili" role="status"></p>
+<p class="not">Kayıtlar bu sayfa açıkken tutulur.</p> </div> </main>
+<hr>
+<footer> <div>
+<h3>İletişim Bilgileri</h3> <p>
+<strong>Kütüphane Atölyesi</strong><br>
+Caferağa Mahallesi, Kütüphane Atölyesi Sokak No: 12<br>
+Kadıköy / İstanbul </p>
+<p>iletisim@kutuphaneatolyesi.example</p>
+<a href="iletisim.html">Bize Ulaş</a> </div>
+<div> <h3>Çalışma Saatleri</h3>
+<p>Hafta içi: 09.00-20.00</p>
+<p>Hafta sonu: 10.00-18.00</p> </div>
+<div> <h3>Hızlı Bağlantılar</h3>
+<a href="index.html">Ana Sayfa</a> <a href="kitap-rezervasyonu.html">Kitap Rezervasyonu</a>
+<a href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonu</a> <a href="rezervasyonlarim.html">Rezervasyonlarım</a>
+<a href="kayit-ol.html">Kayıt Ol</a> <a href="giris-yap.html">Giriş Yap</a> </div> </footer>
+<p class="alt-not">Kütüphane Atölyesi · Eğitim projesi · <a href="Proje_Bilgisi.txt">Proje ve kaynak bilgileri</a></p>
+<script src="kitaplar.js"></script> <script src="kod.js"></script> </body> </html>

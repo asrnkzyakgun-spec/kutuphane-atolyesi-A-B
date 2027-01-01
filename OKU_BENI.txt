@@ -1,0 +1,13 @@
+﻿KÜTÜPHANE ATÖLYESİ – TESLİM PAKETİ
+Asrın Kuzey Akgün | 2620250142
+
+A_Surumu: index.html ile açılır. Mevcut A öğrenme örneği korunmuştur; bağımsız öğrenci sürümü varsa bu klasör onunla değiştirilmelidir.
+B_Surumu: Node.js 24+ ile baslat.bat üzerinden açılır. Ayrıntılı adımlar BASLATMA.txt dosyasındadır.
+PDF: ortak proje tanımı, ekran görüntüleri, testler, prompt kayıtları ve değerlendirme.
+
+A yayın adresi: https://asrnkzyakgun-spec.github.io/kutuphane-atolyesi-A-/
+B kaynak depo: https://github.com/asrnkzyakgun-spec/kutuphane-atolyesi-B-
+B yerel adres: http://localhost:3000
+B için kalıcı internet yayını gerekmiyor; çalıştırılabilir proje bu pakette mevcut. Geçici Cloudflare adresi değişebilir.
+
+Rapordaki önce/sonra ekran görüntüleri B’nin yayınlama aşamasına aittir.

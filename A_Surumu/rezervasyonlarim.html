@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rezervasyonlarım - Kütüphane Atölyesi</title>
+<link rel="stylesheet" href="stil.css"> </head>
+<body onload="hazirla()">
+<header> <h1>Kütüphane Atölyesi</h1>
+<p class="konum">Kadıköy, İstanbul</p>
+<nav aria-label="Ana menü"> <a href="index.html">Ana Sayfa</a>
+<a href="kitap-rezervasyonu.html">Kitap Rezervasyonu</a> <a href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonu</a>
+<a href="rezervasyonlarim.html" class="aktif" aria-current="page">Rezervasyonlarım</a> <a href="iletisim.html">Bize Ulaş</a>
+<a href="kayit-ol.html">Kayıt Ol</a> <a href="giris-yap.html">Giriş Yap</a>
+<button id="temaButonu" type="button" onclick="temaDegistir()" aria-pressed="false" aria-label="Karanlık temaya geç" title="Karanlık temaya geç">🌙</button> </nav> </header>
+<main> <div class="kutu" id="rezervasyonlar">
+<h2>Rezervasyonlarım</h2>
+<p>Rezervasyon işleminizi yapmak veya güncellemek için aşağıdaki hizmetlerden birini seçin.</p>
+<div class="rezervasyon-kartlari"> <div class="rezervasyon-karti">
+<h3>Kitap Rezervasyonları</h3> <p>Katalogdan kitap seçin, uygun tarihi belirleyin ve rezervasyon yapın.</p>
+<a class="rezervasyon-buton" href="kitap-rezervasyonu.html">Kitap Rezervasyonuna Git</a> </div>
+<div class="rezervasyon-karti"> <h3>Kütüphane Rezervasyonları</h3>
+<p>Çalışma salonundaki bireysel veya ortak masalardan yer ayırın.</p>
+<a class="rezervasyon-buton" href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonuna Git</a> </div> </div>
+<p class="not">Kayıtlar ilgili rezervasyon sayfası açıkken geçerlidir.</p> </div> </main>
+<hr>
+<footer> <div>
+<h3>İletişim Bilgileri</h3> <p>
+<strong>Kütüphane Atölyesi</strong><br>
+Caferağa Mahallesi, Kütüphane Atölyesi Sokak No: 12<br>
+Kadıköy / İstanbul </p>
+<p>iletisim@kutuphaneatolyesi.example</p>
+<a href="iletisim.html">Bize Ulaş</a> </div>
+<div> <h3>Çalışma Saatleri</h3>
+<p>Hafta içi: 09.00-20.00</p>
+<p>Hafta sonu: 10.00-18.00</p> </div>
+<div> <h3>Hızlı Bağlantılar</h3>
+<a href="index.html">Ana Sayfa</a> <a href="kitap-rezervasyonu.html">Kitap Rezervasyonu</a>
+<a href="kutuphane-rezervasyonu.html">Kütüphane Rezervasyonu</a> <a href="rezervasyonlarim.html">Rezervasyonlarım</a>
+<a href="kayit-ol.html">Kayıt Ol</a> <a href="giris-yap.html">Giriş Yap</a> </div> </footer>
+<p class="alt-not">Kütüphane Atölyesi · Eğitim projesi · <a href="Proje_Bilgisi.txt">Proje ve kaynak bilgileri</a></p>
+<script src="kod.js"></script> </body> </html>

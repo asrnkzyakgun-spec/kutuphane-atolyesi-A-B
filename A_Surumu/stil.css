@@ -1,0 +1,100 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f7f7; color: #292529;
+    font-family: Arial, sans-serif; line-height: 1.55; }
+header {
+    background: #701f35; color: white; text-align: center;
+    padding: 24px 16px 18px; border-bottom: 4px solid #c7a24d; }
+h1 { font-size: 30px; margin: 0 0 15px; } h2, h3 { margin-top: 0; }
+.konum { margin: -10px 0 16px; font-size: 14px; color: #f1dce1; }
+nav, footer, .masalar, .koltuklar, .ana-baglantilar, .kitap-duzen, .rezervasyon-bilgi, .fotograflar, .kurumsal-bilgiler, .rezervasyon-kartlari {
+    display: flex; flex-wrap: wrap; gap: 12px; }
+nav { justify-content: center; align-items: center; gap: 8px; }
+nav a, .ana-baglantilar a, .rezervasyon-buton { color: white; padding: 8px 10px; text-decoration: none; border-radius: 4px; }
+nav a { font-size: 15px; } nav a:hover, nav a:focus, .ana-baglantilar a:hover, .rezervasyon-buton:hover { background: #94364e; }
+nav a.aktif { text-decoration: underline; } nav a[href="kayit-ol.html"] { background: #e0c37a; color: #39251c; }
+nav a[href="giris-yap.html"] { background: #415d79; } main { width: 100%; padding: 25px 3%; margin: auto; }
+.kutu, .giris-alani, .kitap-kutu, .masa, .rezervasyon-bilgi, .rezervasyon-karti { border: 1px solid #ded9dc; border-radius: 5px; padding: 20px; }
+.kutu, .giris-alani { background: white; margin-bottom: 22px; } .kutu, .rezervasyon-karti { border-top: 3px solid #701f35; padding: 28px; }
+.kutu h2, .giris-yazi h2, .kutu a, footer a, .fotograflar figcaption { color: #701f35; }
+.giris-alani { display: flex; align-items: center; gap: 24px; } img { display: block; width: 100%; border-radius: 6px; }
+.giris-alani img { width: 48%; height: 310px; object-fit: cover; } .giris-yazi { flex: 1; min-width: 0; }
+.giris-yazi h2 { font-size: 28px; line-height: 1.25; } .ana-baglantilar { gap: 10px; }
+.ana-baglantilar a, .rezervasyon-buton { background: #701f35; color: white; padding: 10px 13px; }
+.saat-bilgisi, .not, .alt-not { font-size: 13px; color: #625b60; } label { display: block; font-size: 15px; font-weight: bold; margin: 12px 0 6px; }
+input, select, textarea {
+    display: block; width: 100%; padding: 10px; font: inherit;
+    border: 1px solid #bdb7bb; border-radius: 4px; background: white; color: #292529; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #415d79; }
+button {
+    padding: 10px 15px; margin-top: 12px; font: inherit; cursor: pointer;
+    background: #701f35; color: white; border: 0; border-radius: 4px; }
+button:hover { opacity: .88; }
+#temaButonu {
+    margin: 0; width: 42px; height: 42px; padding: 0; background: #f3e5c0; color: #4c2331; border-radius: 50%; font-size: 22px; }
+.kitap-duzen, .rezervasyon-bilgi, .rezervasyon-kartlari { gap: 20px; } .kitap-kutu, .masa, .rezervasyon-karti { flex: 1; background: #fafafa; }
+.kitap-kutu { min-width: 260px; } .masa { min-width: 160px; padding: 15px; }
+.masa h4 { margin: 6px 0 10px; }
+.rezervasyon-bilgi {
+    align-items: center; justify-content: space-between; background: #f2f5f8; padding: 15px 18px; margin-bottom: 24px; }
+.rezervasyon-bilgi label { margin-top: 0; } .rezervasyon-bilgi p { margin: 5px 0; }
+.koltuk-formu { border-top: 1px solid #ded9dc; padding-top: 22px; margin-top: 25px; max-width: 560px; } .koltuklar { gap: 8px; margin-bottom: 20px; }
+.koltuklar button { width: 44px; min-height: 40px; padding: 5px; margin: 0; background: #286343; } .koltuklar button.dolu { background: #a72020; }
+.koltuklar button.secili { outline: 3px solid #415d79; outline-offset: 1px; } .kroki { position: relative; width: 100%; max-width: 1000px; margin: 0 auto 24px; }
+.kroki-koltuk {
+    position: absolute; left: 0; top: 0; transform: translate(-50%, -50%);
+    width: 3.8%; aspect-ratio: 1; margin: 0; padding: 0; border-radius: 50%; background: #286343; color: white; font-size: 12px; }
+.kroki-koltuk.kirmizi-insan { background: #fff2ee; border: 1px solid #b31d28; color: #a81723; }
+.insan { display: block; position: absolute; top: 10%; bottom: 10%; left: 23%; right: 23%; } .insan::before, .insan::after { content: ""; position: absolute; background: #bd202c; }
+.insan::before { top: 1%; left: 25%; width: 50%; aspect-ratio: 1; border-radius: 50%; } .insan::after { bottom: 7%; left: 0; width: 100%; height: 48%; border-radius: 50% 50% 12% 12%; }
+#aramaSonuc { max-height: 340px; overflow: auto; margin-top: 12px; list-style: none; padding-left: 0; }
+#aramaSonuc li {
+    padding: 9px 5px; border-bottom: 1px solid #ded9dc; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#aramaSonuc button { font-size: 13px; padding: 5px 10px; margin: 0; } .kayitlar { white-space: pre-line; overflow-wrap: anywhere; }
+.basarili { color: #286343; } .hata { color: #ae182b; }
+.form-sayfasi { width: 100%; } .form-sayfasi form { max-width: 950px; }
+.fotograflar { gap: 16px; margin: 24px 0 30px; } .fotograflar figure { flex: 1; min-width: 175px; margin: 0; }
+.fotograflar img { height: 250px; object-fit: cover; } .fotograflar figcaption { padding: 6px 0; font-size: 14px; font-weight: bold; }
+#tarihce { padding: 30px; } #tarihce h2 { font-size: 27px; margin-bottom: 20px; }
+#tarihce h3 { margin-top: 20px; } #tarihce p, #tarihce li { line-height: 1.65; }
+#tarihce .tarihce-giris { font-size: 17px; margin-bottom: 26px; }
+.tarihce-donem {
+    padding: 20px 22px; margin: 18px 0; background: #fafafa; border-left: 3px solid #701f35; border-bottom: 1px solid #ded9dc; border-radius: 0 4px 4px 0; }
+#tarihce .tarihce-donem h3, #tarihce .kurumsal-bilgiler h3 { margin: 0 0 12px; }
+#tarihce .tarihce-donem p, #tarihce .kurumsal-bilgiler p { margin: 0; line-height: 1.8; } .kurumsal-bilgiler { gap: 18px; margin: 30px 0; }
+.kurumsal-bilgiler > div { flex: 1; min-width: 210px; background: #f2f5f8; padding: 20px; border-radius: 5px; }
+.kurumsal-bilgiler > div:nth-child(2) { background: #faf6e9; } #tarihce ul { padding-left: 24px; margin-bottom: 22px; }
+#tarihce li { margin-bottom: 8px; } .saatler { border-collapse: collapse; width: 100%; max-width: 550px; }
+.saatler th, .saatler td { text-align: left; padding: 10px; border-bottom: 1px solid #ded9dc; } .saatler th { background: #f3e5c0; }
+.sorular h3 { margin: 20px 0 5px; font-size: 17px; } .sorular p { margin: 0 0 14px; }
+hr { border: 0; border-top: 1px solid #c8b9be; width: 94%; } footer { width: 100%; margin: auto; padding: 24px 3%; justify-content: space-between; }
+footer > div { flex: 1; min-width: 210px; } footer p { line-height: 1.5; overflow-wrap: anywhere; }
+footer a { display: block; margin: 8px 0; text-decoration: none; } footer a:hover { text-decoration: underline; }
+.alt-not { text-align: center; padding: 12px; } .alt-not a { color: inherit; text-decoration: underline; }
+.rezervasyon-kartlari { margin: 24px 0; } .rezervasyon-karti { min-width: 230px; padding: 24px; }
+.kutu .rezervasyon-buton { display: inline-block; color: white; padding: 12px 16px; } .koyu { background: #101014; color: #f0edf0; color-scheme: dark; }
+.koyu header { background: #4e1427; border-bottom-color: #722c43; }
+.koyu nav a[href="kayit-ol.html"], .koyu nav a[href="giris-yap.html"], .koyu #temaButonu { background: #273956; color: white; }
+.koyu .kutu, .koyu .giris-alani { background: #171923; border-color: #333a4b; border-top-color: #87354e; }
+.koyu .kitap-kutu, .koyu .rezervasyon-bilgi, .koyu .masa, .koyu .tarihce-donem, .koyu .rezervasyon-karti, .koyu .kurumsal-bilgiler > div {
+    background: #1e2638; border-color: #39465d; }
+.koyu .tarihce-donem { border-left-color: #a54562; } .koyu .rezervasyon-karti { border-top-color: #87354e; }
+.koyu .kurumsal-bilgiler > div:nth-child(2), .koyu .saatler th { background: #351d2a; }
+.koyu input, .koyu select, .koyu textarea { background: #151925; color: #f0edf0; border-color: #56627a; }
+.koyu button, .koyu .ana-baglantilar a, .koyu .rezervasyon-buton { background: #87354e; } .koyu .koltuklar button, .koyu .kroki-koltuk { background: #286343; }
+.koyu .koltuklar button.dolu { background: #a72020; } .koyu .kroki-koltuk.kirmizi-insan { background: #fff2ee; }
+.koyu .koltuklar button.secili { outline-color: #a9b9d0; } .koyu .saatler td, .koyu .saatler th, .koyu #aramaSonuc li, .koyu .koltuk-formu { border-color: #39465d; }
+.koyu .hata { color: #ff9b9b; } .koyu .basarili { color: #a4deba; }
+.koyu .not, .koyu .alt-not, .koyu .saat-bilgisi { color: #c6c1ca; }
+.koyu footer a, .koyu .kutu a, .koyu .kutu h2, .koyu .giris-yazi h2, .koyu .fotograflar figcaption { color: #e9a7b8; }
+.koyu .kutu .rezervasyon-buton, .koyu .kutu .ana-baglantilar a { color: white; } .koyu hr { border-color: #50546a; }
+@media (max-width: 700px) {
+    .giris-alani { display: block; } .giris-alani img { width: 100%; height: 220px; margin-bottom: 18px; }
+    .kroki-koltuk { font-size: 9px; } }
+@media (max-width: 600px) {
+    main { padding: 15px 12px; } .masa, .kitap-kutu, .fotograflar figure, .kurumsal-bilgiler > div, .rezervasyon-karti { flex-basis: 100%; min-width: 0; }
+    footer { flex-direction: column; } .kutu, .kitap-kutu, #tarihce { padding: 15px; }
+    .rezervasyon-karti { padding: 18px; } .kutu .rezervasyon-buton { display: block; text-align: center; }
+    .rezervasyon-bilgi > div, .koltuk-formu { width: 100%; min-width: 0; } input, select, textarea, button { font-size: 16px; }
+    .koltuklar button { min-height: 44px; } .kroki-koltuk { font-size: 7px; }
+    .tarihce-donem { padding: 16px; } .fotograflar img { height: 210px; }
+    nav { gap: 5px; } nav a { padding: 6px; font-size: 14px; } }

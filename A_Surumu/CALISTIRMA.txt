@@ -1,0 +1,3 @@
+﻿A sürümü
+
+index.html dosyasını tarayıcıda açın. İnternet bağlantısı gerektirebilen varlıklar dışında yerel HTML/CSS/JS ile çalışır. Dosyaları bir arada tutun. Proje_Bilgisi.txt mevcut çalışma örneğinin kapsamını açıklar.

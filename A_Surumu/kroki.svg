@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" font-family="Arial, sans-serif">
+  <rect width="1000" height="760" fill="#e9ddc8"/>
+  <rect x="5" y="5" width="990" height="750" fill="none" stroke="#6b5a48" stroke-width="10"/>
+  <g fill="#b98b5e" stroke="#6b5a48" stroke-width="3">
+    <rect x="101" y="10" width="58" height="40"/>
+    <rect x="168" y="10" width="58" height="40"/>
+    <rect x="235" y="10" width="58" height="40"/>
+    <rect x="302" y="10" width="58" height="40"/>
+    <rect x="369" y="10" width="58" height="40"/>
+    <rect x="436" y="10" width="58" height="40"/>
+    <rect x="503" y="10" width="58" height="40"/>
+    <rect x="570" y="10" width="58" height="40"/>
+    <rect x="637" y="10" width="58" height="40"/>
+    <rect x="704" y="10" width="58" height="40"/>
+    <rect x="771" y="10" width="58" height="40"/>
+    <rect x="838" y="10" width="58" height="40"/>
+    <rect x="10" y="94" width="40" height="52"/>
+    <rect x="950" y="94" width="40" height="52"/>
+    <rect x="10" y="156" width="40" height="52"/>
+    <rect x="950" y="156" width="40" height="52"/>
+    <rect x="10" y="218" width="40" height="52"/>
+    <rect x="950" y="218" width="40" height="52"/>
+    <rect x="10" y="280" width="40" height="52"/>
+    <rect x="950" y="280" width="40" height="52"/>
+    <rect x="10" y="342" width="40" height="52"/>
+    <rect x="950" y="342" width="40" height="52"/>
+    <rect x="10" y="404" width="40" height="52"/>
+    <rect x="950" y="404" width="40" height="52"/>
+    <rect x="10" y="466" width="40" height="52"/>
+    <rect x="950" y="466" width="40" height="52"/>
+    <rect x="10" y="528" width="40" height="52"/>
+    <rect x="950" y="528" width="40" height="52"/>
+    <rect x="10" y="590" width="40" height="52"/>
+    <rect x="950" y="590" width="40" height="52"/>
+    <rect x="10" y="652" width="40" height="52"/>
+    <rect x="950" y="652" width="40" height="52"/>
+    <rect x="350" y="178" width="300" height="64" rx="10"/>
+    <rect x="350" y="358" width="300" height="64" rx="10"/>
+    <rect x="350" y="538" width="300" height="64" rx="10"/>
+  </g>
+  <g fill="#ffffff" font-size="20" text-anchor="middle">
+    <text x="500" y="217">Ortak Masa 1</text>
+    <text x="500" y="397">Ortak Masa 2</text>
+    <text x="500" y="577">Ortak Masa 3</text>
+  </g>
+  <g fill="#7a3e2b"><rect x="120" y="705" width="260" height="45"/><rect x="620" y="705" width="260" height="45"/></g>
+  <g fill="#ffffff" font-size="18" text-anchor="middle"><text x="250" y="734">Kitap Rafı</text><text x="750" y="734">Kitap Rafı</text></g>
+  <rect x="440" y="745" width="120" height="15" fill="#e9ddc8"/>
+  <text x="500" y="730" font-size="18" fill="#6b5a48" text-anchor="middle">Giriş</text>
+</svg>
